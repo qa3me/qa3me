@@ -36,6 +36,15 @@
 - [Real-Time Cyber Threat Detection & Mitigation](https://www.coursera.org/account/accomplishments/verify/4C2Y3KZ7RGTN) — New York University
 - [Google Cybersecurity Professional Certificate](https://www.coursera.org/account/accomplishments/specialization/JFTZMVLTVHUT) — Google
 
+## Selected repositories
+
+| Repository | Purpose |
+| --- | --- |
+| [security-notes](https://github.com/qa3me/security-notes) | Evidence-led notes on defensive security engineering and operational risk. |
+| [dfir-lab](https://github.com/qa3me/dfir-lab) | Reproducible digital forensics labs and timeline-analysis references. |
+| [hardening-baselines](https://github.com/qa3me/hardening-baselines) | Practical baselines for Linux hosts, web services, and GitHub repositories. |
+| [incident-response-playbooks](https://github.com/qa3me/incident-response-playbooks) | Incident-response procedures and evidence-handling templates. |
+
 ## Public work
 
 Public repositories are released selectively and sanitized before publication. They focus on defensive engineering, digital forensics, incident response, security baselines, and concise technical notes. Client data, private infrastructure details, and live operational material are never published.
