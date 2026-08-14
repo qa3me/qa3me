@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="540" viewBox="0 0 1800 540" role="img" aria-labelledby="title desc">
+  <title id="title">Behzad Qasemi — Cybersecurity Engineer</title>
+  <desc id="desc">QA3 dark minimal GitHub profile header.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#09090b"/>
+      <stop offset="0.6" stop-color="#0b0d0d"/>
+      <stop offset="1" stop-color="#08100e"/>
+    </linearGradient>
+    <linearGradient id="signal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00e5a8" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#00e5a8" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#00e5a8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#ffffff" stroke-opacity="0.022" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#00e5a8" stop-opacity="0.075"/>
+      <stop offset="1" stop-color="#00e5a8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1800" height="540" fill="url(#bg)"/>
+  <rect width="1800" height="540" fill="url(#grid)"/>
+  <circle cx="1498" cy="270" r="330" fill="url(#halo)"/>
+  <rect x="28" y="28" width="1744" height="484" rx="25" fill="none" stroke="#ffffff" stroke-opacity="0.085" stroke-width="1.5"/>
+
+  <path d="M74 130V78h52M1674 462h52v-52" fill="none" stroke="#00e5a8" stroke-opacity="0.42" stroke-width="2"/>
+  <circle cx="102" cy="126" r="5" fill="#00e5a8"/>
+  <text x="124" y="134" fill="#00e5a8" font-family="Share Tech Mono" font-size="22" letter-spacing="5">QA3 / SECURITY ENGINEERING</text>
+
+  <text x="96" y="249" fill="#ffffff" font-family="Michroma" font-size="63" font-weight="400" letter-spacing="4">BEHZAD QASEMI</text>
+  <text x="100" y="305" fill="#b4b4bc" font-family="Share Tech Mono" font-size="28" letter-spacing="5">CYBERSECURITY ENGINEER</text>
+  <rect x="100" y="346" width="735" height="1.5" fill="url(#signal)"/>
+  <text x="100" y="396" fill="#85858e" font-family="Share Tech Mono" font-size="19" letter-spacing="2.7">NETWORK SECURITY  /  DIGITAL FORENSICS  /  INCIDENT RESPONSE</text>
+  <text x="100" y="446" fill="#62626a" font-family="Share Tech Mono" font-size="17" letter-spacing="3.1">SECURING DIGITAL SYSTEMS SINCE 2009</text>
+
+  <g transform="translate(1358 126) scale(4.5)">
+    <rect x="2" y="2" width="60" height="60" rx="15" fill="#090b0b"/>
+    <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="14.25" fill="none" stroke="#26332f" stroke-width="1.5"/>
+    <circle cx="23.5" cy="28" r="11.5" fill="none" stroke="#f5f8f7" stroke-width="4"/>
+    <path d="M31.5 36.5 39 44" fill="none" stroke="#00e5a8" stroke-width="4" stroke-linecap="round"/>
+    <path d="M42 19.5h6.5c4 0 6 1.9 6 4.8 0 3-2 4.8-6 4.8h-4.2m4.2 0c4.2 0 6.5 2.2 6.5 5.5 0 3.4-2.3 5.7-6.5 5.7H42" fill="none" stroke="#00e5a8" stroke-width="3.25" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="49.5" cy="50" r="2" fill="#00e5a8"/>
+  </g>
+  <text x="1497" y="444" text-anchor="middle" fill="#7c7c86" font-family="Share Tech Mono" font-size="17" letter-spacing="4">QA3.ME</text>
+</svg>
