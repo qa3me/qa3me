@@ -40,6 +40,7 @@
 
 | Repository | Purpose |
 | --- | --- |
+| [qa3-tools](https://github.com/qa3me/qa3-tools) | Small defensive security tools with explicit scope, safe defaults, and reproducible behavior. |
 | [security-notes](https://github.com/qa3me/security-notes) | Evidence-led notes on defensive security engineering and operational risk. |
 | [dfir-lab](https://github.com/qa3me/dfir-lab) | Reproducible digital forensics labs and timeline-analysis references. |
 | [hardening-baselines](https://github.com/qa3me/hardening-baselines) | Practical baselines for Linux hosts, web services, and GitHub repositories. |
